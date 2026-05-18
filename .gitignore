@@ -1,0 +1,22 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Credentials & Local Config
+.env
+
+# Python cache & compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Docker Local Database Data Volume
+pg_data/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
